@@ -8,7 +8,7 @@ annotated-doc==0.0.5
     # via fastapi
 annotated-types==0.8.0
     # via pydantic
-anyio==4.15.0
+anyio==4.16.0
     # via
     #   httpx
     #   httpx-ws
@@ -23,11 +23,11 @@ boolean-py==5.0
     # via license-expression
 build==1.6.0
     # via pip-tools
-cachecontrol==0.14.4
+cachecontrol==0.15.0
     # via
     #   cachecontrol
     #   pip-audit
-certifi==2026.10.19
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -45,7 +45,7 @@ coverage==7.17.0
     # via pytest-cov
 cssbeautifier==2.0.3
     # via djlint
-cyclonedx-python-lib==11.12.0
+cyclonedx-python-lib==11.13.0
     # via pip-audit
 defusedxml==0.7.1
     # via py-serializable
@@ -55,17 +55,17 @@ distro==1.9.0 ; sys_platform == "linux"
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
-djlint==1.47.1
+djlint==1.54.2
     # via -r requirements-dev.txt
 editorconfig==0.17.1
     # via
     #   cssbeautifier
     #   jsbeautifier
-fastapi==0.162.0
+fastapi==0.165.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
-filelock==4.2.1
+filelock==4.3.2
     # via cachecontrol
 h11==0.16.0
     # via
@@ -78,14 +78,14 @@ httpcore==1.0.9
     #   httpx-ws
 httptools==0.9.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
     #   httpx-ws
     #   lmstudio
     #   pytest-httpx
-httpx-ws==0.9.0
+httpx-ws==0.10.0
     # via lmstudio
 idna==3.20
     # via
@@ -106,7 +106,7 @@ jsbeautifier==2.0.3
     #   djlint
 json5==0.17.3
     # via djlint
-librt==0.16.0
+librt==0.17.0
     # via mypy
 license-expression==30.4.4
     # via cyclonedx-python-lib
@@ -114,7 +114,7 @@ lmstudio==1.5.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via rich
 markupsafe==3.0.3
     # via jinja2
@@ -128,17 +128,17 @@ msgspec==0.22.0
     # via lmstudio
 mypy==2.4.1
     # via -r requirements-dev.txt
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via
     #   isort
     #   mypy
-narwhals==2.28.0
+narwhals==2.29.0
     # via plotly
 numpy==2.4.6
     # via scipy
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
-packaging==26.3
+packaging==26.4
     # via
     #   build
     #   pip-audit
@@ -158,13 +158,13 @@ pip-audit==2.10.1
     # via -r requirements-dev.txt
 pip-requirements-parser==32.0.1
     # via pip-audit
-pip-tools==7.6.1
+pip-tools==7.7.0
     # via -r requirements-dev.txt
 platformdirs==4.14.0
     # via
     #   pip-audit
     #   pylint
-plotly==7.1.0
+plotly==7.2.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
@@ -180,7 +180,7 @@ py-cpuinfo==9.0.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
-py-serializable==2.1.0
+py-serializable==2.2.0
     # via cyclonedx-python-lib
 pycairo==1.29.1
     # via pygobject
@@ -224,7 +224,7 @@ pyyaml==6.0.3
     #   -r requirements.txt
     #   djlint
     #   uvicorn
-regex==2026.9.3
+regex==2026.11.25
     # via djlint
 reportlab==5.1.0
     # via
@@ -274,7 +274,7 @@ typing-inspection==0.4.4
     #   pydantic
 urllib3==2.8.0
     # via requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
@@ -282,7 +282,7 @@ uvloop==0.23.0
     # via uvicorn
 watchfiles==1.3.0
     # via uvicorn
-websockets==17.3
+websockets==17.4
     # via uvicorn
 wheel==0.48.0
     # via pip-tools
