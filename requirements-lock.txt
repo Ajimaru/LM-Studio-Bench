@@ -65,7 +65,7 @@ fastapi==0.141.1
     # via
     #   -r requirements-dev.txt
     #   -r requirements.txt
-filelock==4.2.1
+filelock==4.3.0
     # via cachecontrol
 h11==0.16.0
     # via
